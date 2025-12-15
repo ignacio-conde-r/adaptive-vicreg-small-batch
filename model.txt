@@ -1,0 +1,15 @@
+# Model Files
+
+models/vicreg_baseline.pt
+Description: Baseline VICReg encoder + projector trained on CIFAR-10.
+
+models/adaptive_vicreg.pt
+Description: Adaptive VICReg model (AVT + SICov + coefficient schedules).
+
+# (Optional) Ablation Models
+models/vicreg_avt_only.pt
+models/vicreg_sicov_only.pt
+
+Note:
+These models are generated during training in the Jupyter notebook.  
+  

@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (DO NOT TRACK)
+data/
+*.tar.gz
+
+# Trained models / checkpoints
+models/**/*.pt
+models/**/*.pth
+
+# Experiment outputs (binary)
+results/**/*.npy
+
+# OS / editor junk
+.DS_Store
+*.swp
+*Zone.Identifier*
+.gitignorecat

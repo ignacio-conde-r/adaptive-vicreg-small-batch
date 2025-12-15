@@ -1,0 +1,15 @@
+# Dataset Information
+
+Dataset: CIFAR-10
+Download Method: torchvision.datasets.CIFAR10
+Usage: Self-supervised pretraining + linear probe evaluation
+Location at runtime: data/cifar10
+
+(Optional) Dataset: STL-10
+Download Method: torchvision.datasets.STL10
+Usage: Additional unlabeled data for pretraining (optional)
+Location: data/stl10
+
+Notes:
+- Large datasets should NOT be uploaded in submission zip.
+- If data exceeds 10MB, store externally and reference here.
